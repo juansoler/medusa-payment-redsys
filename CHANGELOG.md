@@ -5,6 +5,20 @@ All notable changes to this project will be documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-10-25
+
+### Changed
+
+- Updated MedusaJS dependencies to v2.22.1: `@medusajs/framework`, `@medusajs/cli`, `@medusajs/medusa` and `@medusajs/types` (peer dependency is now `^2.22.1`).
+- Raised the Node.js engine requirement to `>=22.22.0`, as required by Medusa v2.22.
+- Updated `redsys-easy` to `^5.3.2` and dev tooling (`typescript`, `vitest`, `@swc/core`, `@types/node`).
+- Test assertions adapted to the stricter optional `data` typing in the new `@medusajs/types`.
+- README prerequisites and persistence docs updated (payment session `data` is the source of truth since 1.1.3; the `redsys_payment_reference` table no longer exists).
+
+### Acknowledgements
+
+- Thanks to [TomatitoCodes](https://github.com/TomatitoCodes) for discovering and responsibly reporting the vulnerability in the webhook/HMAC authorization flow. His report led to the security hardening shipped in v1.1.1–v1.1.4, where a payment can only be authorized by an HMAC-verified, fully matching Redsys webhook instead of client-controlled session state.
+
 ## [1.1.4] - 2026-08-31
 
 ### Fixed

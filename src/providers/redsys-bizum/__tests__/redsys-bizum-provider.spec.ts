@@ -130,12 +130,12 @@ describe("RedsysBizumProviderService", () => {
       } as any)
 
       expect(result.id).toBe(SESSION_ID)
-      expect(result.data.webhookConfirmed).toBe(false)
+      expect(result.data!.webhookConfirmed).toBe(false)
 
       const params = mockRedsysApi.createRedirectForm.mock.calls[0][0]
       expect(params.DS_MERCHANT_PAYMETHODS).toBe("z")
       expect(params.DS_MERCHANT_MERCHANTDATA).toBe(
-        `|${SESSION_ID}|${result.data.orderId}`
+        `|${SESSION_ID}|${result.data!.orderId}`
       )
     })
 
@@ -433,15 +433,15 @@ describe("RedsysBizumProviderService", () => {
         context: {},
       } as any)
 
-      expect(result.data.medusaSessionId).toBe(SESSION_ID)
-      expect(result.data.amount).toBe("1000")
-      expect(result.data.webhookConfirmed).toBe(false)
-      expect(result.data.orderId).not.toBe(ORDER_ID)
+      expect(result.data!.medusaSessionId).toBe(SESSION_ID)
+      expect(result.data!.amount).toBe("1000")
+      expect(result.data!.webhookConfirmed).toBe(false)
+      expect(result.data!.orderId).not.toBe(ORDER_ID)
 
       const params = mockRedsysApi.createRedirectForm.mock.calls[0][0]
       expect(params.DS_MERCHANT_PAYMETHODS).toBe("z")
       expect(params.DS_MERCHANT_MERCHANTDATA).toBe(
-        `cart_1|${SESSION_ID}|${result.data.orderId}`
+        `cart_1|${SESSION_ID}|${result.data!.orderId}`
       )
     })
   })

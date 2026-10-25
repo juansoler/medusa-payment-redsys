@@ -130,11 +130,11 @@ describe("RedsysProviderService", () => {
       } as any)
 
       expect(result.id).toBe(SESSION_ID)
-      expect(result.data.status).toBe("pending")
-      expect(result.data.webhookConfirmed).toBe(false)
-      expect(result.data.medusaSessionId).toBe(SESSION_ID)
+      expect(result.data!.status).toBe("pending")
+      expect(result.data!.webhookConfirmed).toBe(false)
+      expect(result.data!.medusaSessionId).toBe(SESSION_ID)
 
-      const orderId = result.data.orderId as string
+      const orderId = result.data!.orderId as string
       expect(orderId).toMatch(/^\d{4}[A-Z0-9]{8}$/)
 
       const params = mockRedsysApi.createRedirectForm.mock.calls[0][0]
@@ -166,7 +166,7 @@ describe("RedsysProviderService", () => {
 
       const params = mockRedsysApi.createRedirectForm.mock.calls[0][0]
       expect(params.DS_MERCHANT_MERCHANTDATA).toBe(
-        `|${SESSION_ID}|${result.data.orderId}`
+        `|${SESSION_ID}|${result.data!.orderId}`
       )
     })
 
@@ -664,11 +664,11 @@ describe("RedsysProviderService", () => {
         context: {},
       } as any)
 
-      expect(result.data.medusaSessionId).toBe(SESSION_ID)
-      expect(result.data.amount).toBe("5000")
-      expect(result.data.webhookConfirmed).toBe(false)
+      expect(result.data!.medusaSessionId).toBe(SESSION_ID)
+      expect(result.data!.amount).toBe("5000")
+      expect(result.data!.webhookConfirmed).toBe(false)
 
-      const orderId = result.data.orderId as string
+      const orderId = result.data!.orderId as string
       expect(orderId).not.toBe(ORDER_ID)
 
       const params = mockRedsysApi.createRedirectForm.mock.calls[0][0]
