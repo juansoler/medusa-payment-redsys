@@ -5,6 +5,13 @@ All notable changes to this project will be documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.1] - 2026-11-02
+
+### Changed
+
+- Updated MedusaJS dependencies to v2.22.2: `@medusajs/framework`, `@medusajs/cli`, `@medusajs/medusa` and `@medusajs/types` (peer dependency is now `^2.22.2`).
+- No source changes were required: the plugin builds, typechecks and passes its full test suite against Medusa v2.22.2.
+
 ## [1.2.0] - 2026-10-25
 
 ### Changed

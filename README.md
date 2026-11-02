@@ -21,7 +21,7 @@ This plugin enables payment processing through Redsys' hosted payment page (TPV 
 
 ## Prerequisites
 
-- MedusaJS v2.22.1 or later
+- MedusaJS v2.22.2 or later
 - Node.js v22.22.0 or later
 - A [Redsys merchant account](https://comercios.redsys.es/) (or sandbox test credentials)
 - `redsys-easy` v5.3.2+ (installed automatically as a dependency)
@@ -367,6 +367,11 @@ npx medusa plugin:add ../path-to/@jsm406/medusa-plugin-redsys
 MIT — see [LICENSE](./LICENSE) file for details.
 
 ## Version History
+
+### v1.2.1 (2026-11-02)
+
+- **Updated**: MedusaJS dependencies to v2.22.2 (`@medusajs/framework`, `@medusajs/cli`, `@medusajs/medusa`, `@medusajs/types`)
+- **Verified**: No source changes required — the plugin builds, typechecks and passes its test suite against Medusa v2.22.2
 
 ### v1.2.0 (2026-10-25)
 
