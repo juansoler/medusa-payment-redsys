@@ -6,6 +6,8 @@ This plugin enables payment processing through Redsys' hosted payment page (TPV 
 
 > **Production-proven**: This plugin is derived from a live production Medusa store processing real Redsys payments.
 
+> 💡 **Want a modern dashboard for your Redsys TPV?** With **[MONEI](https://monei.com/?utm_source=medusa-plugin-redsys&utm_medium=readme&utm_campaign=redsys-byoa)** you can keep your existing bank's Redsys credentials and fees while upgrading from the classic Redsys portal to MONEI's modern dashboard, analytics, Apple Pay, Google Pay, PayPal, and embedded checkout. [Learn how it works ↓](#upgrade-your-redsys-tpv-with-monei)
+
 ## Features
 
 - Redsys hosted payment page / TPV Virtual redirect flow
@@ -18,6 +20,23 @@ This plugin enables payment processing through Redsys' hosted payment page (TPV 
 - **Secure webhook correlation**: a payment is only authorized after a valid, fully matching webhook (order, session, amount, currency, provider, merchant, terminal and transaction type)
 - Spanish error messages for Redsys response codes
 - Zero PCI scope — card data is handled by Redsys' secure page
+
+## Upgrade Your Redsys TPV with MONEI
+
+Already have a Redsys TPV Virtual with your bank, but want a modern payment dashboard, better analytics, and extra payment methods?
+
+**[MONEI](https://monei.com/?utm_source=medusa-plugin-redsys&utm_medium=readme&utm_campaign=redsys-byoa)** lets you **bring your own Redsys TPV credentials** (`Merchant Code / FUC`, `Terminal`, and `SHA-256 Secret Key`):
+
+- **Keep your bank & Redsys rates**: Add your Redsys credentials in the MONEI Dashboard (**Settings → Payment methods → Card → [Connect Redsys](https://docs.monei.com/onboarding/connect-redsys/?utm_source=medusa-plugin-redsys&utm_medium=readme&utm_campaign=redsys-byoa)**). MONEI communicates directly with Redsys to authorize card payments on your behalf.
+- **Replace the legacy Redsys portal**: Manage all transactions, refunds, real-time analytics, and payment orchestration from the **[MONEI Dashboard](https://dashboard.monei.com/?utm_source=medusa-plugin-redsys&utm_medium=readme&utm_campaign=redsys-byoa)** instead of *Canales Redsys*.
+- **Unlock more payment methods**: Easily add Apple Pay, Google Pay, Click to Pay, PayPal, Bizum, and embedded checkout components (`monei.js`) alongside your Redsys card processing.
+
+| Setup | Administration Panel | MedusaJS v2 Plugin to Install |
+|---|---|---|
+| **Direct Redsys TPV** *(no intermediary)* | Classic Redsys Portal (*Canales Redsys*) | **`@jsm406/medusa-plugin-redsys`** *(this plugin)* |
+| **Redsys TPV connected to MONEI** *(or MONEI native)* | **[MONEI Dashboard](https://dashboard.monei.com/?utm_source=medusa-plugin-redsys&utm_medium=readme&utm_campaign=redsys-byoa)** | **[`medusa-payment-monei`](https://github.com/MONEI/medusa-payment-monei)** *(official MONEI plugin)* |
+
+> **Note**: To manage your Redsys payments through MONEI, connect your Redsys credentials inside [MONEI](https://docs.monei.com/onboarding/connect-redsys/?utm_source=medusa-plugin-redsys&utm_medium=readme&utm_campaign=redsys-byoa) and use the official **[`medusa-payment-monei`](https://github.com/MONEI/medusa-payment-monei)** plugin in your Medusa project instead of this one.
 
 ## Prerequisites
 
