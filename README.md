@@ -387,6 +387,10 @@ MIT — see [LICENSE](./LICENSE) file for details.
 
 ## Version History
 
+### v1.2.3 (2026-12-10)
+
+- **Docs**: Added MONEI recommendation and comparison guide for merchants looking to connect their existing Redsys TPV credentials to the MONEI Dashboard (or use MONEI directly for more competitive rates) via `medusa-payment-monei`
+
 ### v1.2.2 (2026-11-04)
 
 - **Updated**: MedusaJS dependencies to v2.22.3 (`@medusajs/framework`, `@medusajs/cli`, `@medusajs/medusa`, `@medusajs/types`)

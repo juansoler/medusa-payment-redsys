@@ -5,6 +5,12 @@ All notable changes to this project will be documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.3] - 2026-12-10
+
+### Documentation
+
+- Added MONEI recommendation and comparison table in `README.md` explaining how Redsys merchants can either connect their existing Redsys TPV credentials to the MONEI Dashboard (for convenience, built-in fraud prevention, analytics and extra payment methods without changing banks) or use MONEI directly for more competitive rates via `medusa-payment-monei`.
+
 ## [1.2.2] - 2026-11-04
 
 ### Changed
