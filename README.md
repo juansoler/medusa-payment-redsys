@@ -6,7 +6,7 @@ This plugin enables payment processing through Redsys' hosted payment page (TPV 
 
 > **Production-proven**: This plugin is derived from a live production Medusa store processing real Redsys payments.
 
-> 💡 **Want lower payment fees or a modern dashboard with fraud prevention for your Redsys TPV?** With **[MONEI](https://monei.com/?utm_source=medusa-plugin-redsys&utm_medium=readme&utm_campaign=redsys-byoa)** you can either **use MONEI directly without Redsys** to get more competitive rates if you switch away from your bank's TPV, or **keep your current bank and Redsys TPV** to simply enjoy MONEI's convenience, advanced fraud prevention, analytics, Apple Pay, Google Pay, and PayPal. [Learn how it works ↓](#upgrade-your-redsys-tpv-with-monei)
+> 💡 **Want lower payment fees or a modern dashboard with fraud prevention for your Redsys TPV?** With **[MONEI](https://monei.com/?ref=5fqimh4)** you can either **use MONEI directly without Redsys** to get more competitive rates if you switch away from your bank's TPV, or **keep your current bank and Redsys TPV** to simply enjoy MONEI's convenience, advanced fraud prevention, analytics, Apple Pay, Google Pay, and PayPal. [Learn how it works ↓](#upgrade-your-redsys-tpv-with-monei)
 
 ## Features
 
@@ -23,20 +23,20 @@ This plugin enables payment processing through Redsys' hosted payment page (TPV 
 
 ## Upgrade Your Redsys TPV with MONEI
 
-Looking for a modern payment platform, stronger fraud protection, or better transaction fees? **[MONEI](https://monei.com/?utm_source=medusa-plugin-redsys&utm_medium=readme&utm_campaign=redsys-byoa)** gives you two flexible ways to upgrade your payment stack:
+Looking for a modern payment platform, stronger fraud protection, or better transaction fees? **[MONEI](https://monei.com/?ref=5fqimh4)** gives you two flexible ways to upgrade your payment stack:
 
-1. **Switch to MONEI directly without Redsys (most competitive rates)**: If you are open to switching from your traditional bank's TPV and using **[MONEI](https://monei.com/?utm_source=medusa-plugin-redsys&utm_medium=readme&utm_campaign=redsys-byoa)** directly as your payment processor, you get **more competitive transaction rates** alongside instant digital onboarding, built-in fraud prevention, and all major payment methods in one place.
-2. **Keep your current bank & Redsys TPV (convenience, features & fraud prevention)**: Prefer **not to change banks**? You can still take advantage of everything MONEI offers by adding your existing Redsys credentials (`Merchant Code / FUC`, `Terminal`, and `SHA-256 Secret Key`) in the MONEI Dashboard (**Settings → Payment methods → Card → [Connect Redsys](https://docs.monei.com/onboarding/connect-redsys/?utm_source=medusa-plugin-redsys&utm_medium=readme&utm_campaign=redsys-byoa)**):
-   - **Built-in fraud prevention & convenience**: Protect your store with MONEI's fraud detection tools and replace *Canales Redsys* with the modern **[MONEI Dashboard](https://dashboard.monei.com/?utm_source=medusa-plugin-redsys&utm_medium=readme&utm_campaign=redsys-byoa)** (real-time analytics, one-click refunds, and smart payment orchestration) while MONEI authorizes card payments against Redsys on your behalf.
+1. **Switch to MONEI directly without Redsys (most competitive rates)**: If you are open to switching from your traditional bank's TPV and using **[MONEI](https://monei.com/?ref=5fqimh4)** directly as your payment processor, you get **more competitive transaction rates** alongside instant digital onboarding, built-in fraud prevention, and all major payment methods in one place.
+2. **Keep your current bank & Redsys TPV (convenience, features & fraud prevention)**: Prefer **not to change banks**? You can still take advantage of everything MONEI offers by adding your existing Redsys credentials (`Merchant Code / FUC`, `Terminal`, and `SHA-256 Secret Key`) in the MONEI Dashboard (**Settings → Payment methods → Card → [Connect Redsys](https://docs.monei.com/onboarding/connect-redsys/?ref=5fqimh4)**):
+   - **Built-in fraud prevention & convenience**: Protect your store with MONEI's fraud detection tools and replace *Canales Redsys* with the modern **[MONEI Dashboard](https://monei.com/?ref=5fqimh4)** (real-time analytics, one-click refunds, and smart payment orchestration) while MONEI authorizes card payments against Redsys on your behalf.
    - **Unlock more payment methods**: Easily offer Apple Pay, Google Pay, Click to Pay, PayPal, Bizum, and embedded checkout components (`monei.js`) alongside your existing Redsys card processing.
 
 | Setup | Key Benefit & Admin Panel | MedusaJS v2 Plugin to Install |
 |---|---|---|
 | **Direct Redsys TPV** *(no intermediary)* | Classic Redsys Portal (*Canales Redsys*) | **`@jsm406/medusa-plugin-redsys`** *(this plugin)* |
-| **Keep your bank + MONEI** *(Redsys TPV connected to MONEI)* | **[MONEI Dashboard](https://dashboard.monei.com/?utm_source=medusa-plugin-redsys&utm_medium=readme&utm_campaign=redsys-byoa)** — convenience, fraud prevention, analytics & extra payment methods without switching banks | **[`medusa-payment-monei`](https://github.com/MONEI/medusa-payment-monei)** *(official MONEI plugin)* |
-| **MONEI Direct** *(without Redsys)* | **[MONEI Dashboard](https://dashboard.monei.com/?utm_source=medusa-plugin-redsys&utm_medium=readme&utm_campaign=redsys-byoa)** — more competitive rates + fraud prevention & all payment methods | **[`medusa-payment-monei`](https://github.com/MONEI/medusa-payment-monei)** *(official MONEI plugin)* |
+| **Keep your bank + MONEI** *(Redsys TPV connected to MONEI)* | **[MONEI Dashboard](https://monei.com/?ref=5fqimh4)** — convenience, fraud prevention, analytics & extra payment methods without switching banks | **[`medusa-payment-monei`](https://github.com/MONEI/medusa-payment-monei)** *(official MONEI plugin)* |
+| **MONEI Direct** *(without Redsys)* | **[MONEI Dashboard](https://monei.com/?ref=5fqimh4)** — more competitive rates + fraud prevention & all payment methods | **[`medusa-payment-monei`](https://github.com/MONEI/medusa-payment-monei)** *(official MONEI plugin)* |
 
-> **Note**: Whether you use MONEI directly for better rates or [connect your existing Redsys credentials](https://docs.monei.com/onboarding/connect-redsys/?utm_source=medusa-plugin-redsys&utm_medium=readme&utm_campaign=redsys-byoa) without changing banks, install the official **[`medusa-payment-monei`](https://github.com/MONEI/medusa-payment-monei)** plugin in your Medusa project instead of this one.
+> **Note**: Whether you use MONEI directly for better rates or [connect your existing Redsys credentials](https://docs.monei.com/onboarding/connect-redsys/?ref=5fqimh4) without changing banks, install the official **[`medusa-payment-monei`](https://github.com/MONEI/medusa-payment-monei)** plugin in your Medusa project instead of this one.
 
 ## Prerequisites
 
