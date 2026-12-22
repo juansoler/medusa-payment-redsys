@@ -6,7 +6,7 @@ This plugin enables payment processing through Redsys' hosted payment page (TPV 
 
 > **Production-proven**: This plugin is derived from a live production Medusa store processing real Redsys payments.
 
-> 💡 **Want lower payment fees or a modern dashboard with fraud prevention for your Redsys TPV?** With **[MONEI](https://monei.com/?ref=5fqimh4)** you can either **use MONEI directly without Redsys** to get more competitive rates if you switch away from your bank's TPV, or **keep your current bank and Redsys TPV** to simply enjoy MONEI's convenience, advanced fraud prevention, analytics, Apple Pay, Google Pay, and PayPal. [Learn how it works ↓](#upgrade-your-redsys-tpv-with-monei)
+> 💡 **Want lower payment fees or a modern dashboard with fraud prevention for your Redsys TPV?** Sign up for **[MONEI](https://monei.com/?ref=5fqimh4)** through this link to get **100% off MONEI transaction processing fees for 13 weeks (~3 months)** after account approval. You can either **use MONEI directly without Redsys** for more competitive rates, or **keep your current bank and Redsys TPV** to enjoy MONEI's dashboard, fraud prevention, analytics, Apple Pay, Google Pay, and PayPal. [See how it works & promo details ↓](#upgrade-your-redsys-tpv-with-monei)
 
 ## Features
 
@@ -25,6 +25,13 @@ This plugin enables payment processing through Redsys' hosted payment page (TPV 
 
 Looking for a modern payment platform, stronger fraud protection, or better transaction fees? **[MONEI](https://monei.com/?ref=5fqimh4)** gives you two flexible ways to upgrade your payment stack:
 
+> 🎁 **Exclusive Promo (100% off MONEI transaction fees for 13 weeks):**
+> Merchants who sign up via **[this partner link](https://monei.com/?ref=5fqimh4)** receive a **100% discount on MONEI's transaction processing fees for the first 13 weeks** (~3 months) following account approval.
+>
+> **Terms & conditions:**
+> - Applies exclusively to MONEI's transaction processing fees (typically the bulk of the MONEI invoice).
+> - **Acquiring fees** are not included and are billed as usual.
+> - **Other services** (fraud detection, daily platform usage, additional users, SFTP reports, etc.) remain billed at standard rates.
 1. **Switch to MONEI directly without Redsys (most competitive rates)**: If you are open to switching from your traditional bank's TPV and using **[MONEI](https://monei.com/?ref=5fqimh4)** directly as your payment processor, you get **more competitive transaction rates** alongside instant digital onboarding, built-in fraud prevention, and all major payment methods in one place.
 2. **Keep your current bank & Redsys TPV (convenience, features & fraud prevention)**: Prefer **not to change banks**? You can still take advantage of everything MONEI offers by adding your existing Redsys credentials (`Merchant Code / FUC`, `Terminal`, and `SHA-256 Secret Key`) in the MONEI Dashboard (**Settings → Payment methods → Card → [Connect Redsys](https://docs.monei.com/onboarding/connect-redsys/?ref=5fqimh4)**):
    - **Built-in fraud prevention & convenience**: Protect your store with MONEI's fraud detection tools and replace *Canales Redsys* with the modern **[MONEI Dashboard](https://monei.com/?ref=5fqimh4)** (real-time analytics, one-click refunds, and smart payment orchestration) while MONEI authorizes card payments against Redsys on your behalf.
@@ -33,8 +40,8 @@ Looking for a modern payment platform, stronger fraud protection, or better tran
 | Setup | Key Benefit & Admin Panel | MedusaJS v2 Plugin to Install |
 |---|---|---|
 | **Direct Redsys TPV** *(no intermediary)* | Classic Redsys Portal (*Canales Redsys*) | **`@jsm406/medusa-plugin-redsys`** *(this plugin)* |
-| **Keep your bank + MONEI** *(Redsys TPV connected to MONEI)* | **[MONEI Dashboard](https://monei.com/?ref=5fqimh4)** — convenience, fraud prevention, analytics & extra payment methods without switching banks | **[`medusa-payment-monei`](https://github.com/MONEI/medusa-payment-monei)** *(official MONEI plugin)* |
-| **MONEI Direct** *(without Redsys)* | **[MONEI Dashboard](https://monei.com/?ref=5fqimh4)** — more competitive rates + fraud prevention & all payment methods | **[`medusa-payment-monei`](https://github.com/MONEI/medusa-payment-monei)** *(official MONEI plugin)* |
+| **Keep your bank + MONEI** *(Redsys TPV connected to MONEI)* | **[MONEI Dashboard](https://monei.com/?ref=5fqimh4)** — convenience, fraud prevention, analytics & extra payment methods without switching banks *(13 weeks 0% MONEI tx fees)* | **[`medusa-payment-monei`](https://github.com/MONEI/medusa-payment-monei)** *(official MONEI plugin)* |
+| **MONEI Direct** *(without Redsys)* | **[MONEI Dashboard](https://monei.com/?ref=5fqimh4)** — more competitive rates + fraud prevention & all payment methods *(13 weeks 0% MONEI tx fees)* | **[`medusa-payment-monei`](https://github.com/MONEI/medusa-payment-monei)** *(official MONEI plugin)* |
 
 > **Note**: Whether you use MONEI directly for better rates or [connect your existing Redsys credentials](https://docs.monei.com/onboarding/connect-redsys/?ref=5fqimh4) without changing banks, install the official **[`medusa-payment-monei`](https://github.com/MONEI/medusa-payment-monei)** plugin in your Medusa project instead of this one.
 
@@ -390,6 +397,7 @@ MIT — see [LICENSE](./LICENSE) file for details.
 ### v1.2.3 (2026-12-10)
 
 - **Docs**: Added MONEI recommendation and comparison guide for merchants looking to connect their existing Redsys TPV credentials to the MONEI Dashboard (or use MONEI directly for more competitive rates) via `medusa-payment-monei`
+- **Docs**: Added MONEI 13-week 100% transaction fee discount details and terms
 
 ### v1.2.2 (2026-11-04)
 
