@@ -32,6 +32,7 @@ Looking for a modern payment platform, stronger fraud protection, or better tran
 > - Applies exclusively to MONEI's transaction processing fees (typically the bulk of the MONEI invoice).
 > - **Acquiring fees** are not included and are billed as usual.
 > - **Other services** (fraud detection, daily platform usage, additional users, SFTP reports, etc.) remain billed at standard rates.
+
 1. **Switch to MONEI directly without Redsys (most competitive rates)**: If you are open to switching from your traditional bank's TPV and using **[MONEI](https://monei.com/?ref=5fqimh4)** directly as your payment processor, you get **more competitive transaction rates** alongside instant digital onboarding, built-in fraud prevention, and all major payment methods in one place.
 2. **Keep your current bank & Redsys TPV (convenience, features & fraud prevention)**: Prefer **not to change banks**? You can still take advantage of everything MONEI offers by adding your existing Redsys credentials (`Merchant Code / FUC`, `Terminal`, and `SHA-256 Secret Key`) in the MONEI Dashboard (**Settings → Payment methods → Card → [Connect Redsys](https://docs.monei.com/onboarding/connect-redsys/?ref=5fqimh4)**):
    - **Built-in fraud prevention & convenience**: Protect your store with MONEI's fraud detection tools and replace *Canales Redsys* with the modern **[MONEI Dashboard](https://monei.com/?ref=5fqimh4)** (real-time analytics, one-click refunds, and smart payment orchestration) while MONEI authorizes card payments against Redsys on your behalf.
